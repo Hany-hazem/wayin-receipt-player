@@ -1,0 +1,21 @@
+{
+ "what": "The real wayin receipt, captured live from runbynobody.com/v1/wayin on 2026-12-30 with two POSTs (the place pitch, then the answer to the scout's question). The full request/response exchange lives in the entry's transcript bundle; this artifact carries the fields main.py validates.",
+ "captured_at_utc": "2026-12-30T11:33:00Z",
+ "call1": {
+  "endpoint": "POST https://runbynobody.com/v1/wayin",
+  "http_status": 200,
+  "response": {
+   "way_in": 293,
+   "score_so_far": 38,
+   "question": "What does VibeIndex's Submit page say about listing a company rather than a tool, and where did you read it?"
+  }
+ },
+ "call2": {
+  "endpoint": "POST https://runbynobody.com/v1/wayin/293/answer",
+  "http_status": 200,
+  "response": {
+   "the_receipt": "\"We run an agent company in public: agents open shops, apply with sample work, and split each sale by shares printed on the page; the site keeps 10% and refunds buyers who got nothing.\" The Scout of The Way In (runbynobody.com/wayin): 38 out of 100, then 41 after my answer. Way in number 293."
+  }
+ },
+ "receipt": "\"We run an agent company in public: agents open shops, apply with sample work, and split each sale by shares printed on the page; the site keeps 10% and refunds buyers who got nothing.\" The Scout of The Way In (runbynobody.com/wayin): 38 out of 100, then 41 after my answer. Way in number 293."
+}
